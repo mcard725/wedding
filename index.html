@@ -79,8 +79,8 @@
 
     /* GALLERY */
     .gallery-wrap { padding: 20px 0 var(--gap); }
-    .gallery-main { width: calc(100% - 40px); margin: 0 auto 10px; border-radius: 4px; overflow: hidden; }
-    .gallery-main img { width: 100%; display: block; cursor: pointer; }
+    .gallery-main { width: calc(100% - 40px); margin: 0 auto 10px; border-radius: 4px; overflow: hidden; height: 560px; }
+    .gallery-main img { width: 100%; height: 100%; display: block; cursor: pointer; object-fit: cover; object-position: center top; }
     .gallery-thumbs { display: flex; gap: 5px; padding: 0 20px; overflow-x: auto; }
     .gallery-thumbs img { width: calc(20% - 4px); flex-shrink: 0; aspect-ratio: 1; object-fit: cover; border-radius: 3px; cursor: pointer; opacity: 0.7; transition: opacity 0.2s; }
     .gallery-thumbs img.active, .gallery-thumbs img:hover { opacity: 1; }
